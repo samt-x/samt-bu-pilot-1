@@ -10,7 +10,7 @@ last_editor: Erik Hagen
 
 {{< i-arbeid >}}
 
-Veien videre er fase 2: en videreføring på 12 uker. Planen er et utkast (versjon 0.3, 29. september 2026) og ikke godkjent. Foreslått prosjekteier er KS Digital. Arbeidspakker, milepæler og tidsplan står under [Oppgaver og framdrift](/pilotering/pilot-1/oppgaver-og-framdrift/#plan-for-fase-2).
+Veien videre er fase 2: en videreføring på 12 uker. Planen er et utkast (versjon 0.3, 29. september 2026) og ikke godkjent. Foreslått prosjekteier er KS Digital. Arbeidspakker, milepæler og tidsplan står under [Plan og status](/pilotering/pilot-1/plan-og-status/#plan-for-fase-2).
 
 ## Kjerneidé
 
