@@ -10,9 +10,7 @@ last_editor: Erik Hagen
 
 ---
 
-## Status
-
-Fase 1 ble avsluttet med en demo 30. april 2026. Den tekniske utviklingen ble satt på pause til slutten av august. Fase 2 er planlagt som en videreføring på 12 uker, men planen er ikke godkjent og oppstartsdatoen er ikke satt.
+> **Merknad om status (november 2026):** Fase 1 ble avsluttet med en demo 30. april 2026. Den tekniske utviklingen ble satt på pause til slutten av august. Fase 2 er planlagt som en videreføring på 12 uker, men planen er ikke godkjent og oppstartsdatoen er ikke satt.
 
 ## Opprinnelig plan for fase 1
 

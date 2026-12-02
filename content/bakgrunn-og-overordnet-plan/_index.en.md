@@ -10,9 +10,7 @@ last_editor: Erik Hagen
 
 ---
 
-## Status
-
-Phase 1 was concluded with a demo on 30 April 2026. Technical development was paused until the end of August. Phase 2 is planned as a 12-week continuation, but the plan has not been approved and the start date has not been set.
+> **Note on status (November 2026):** Phase 1 was concluded with a demo on 30 April 2026. Technical development was paused until the end of August. Phase 2 is planned as a 12-week continuation, but the plan has not been approved and the start date has not been set.
 
 ## Original plan for phase 1
 
