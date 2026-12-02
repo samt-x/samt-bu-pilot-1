@@ -1,7 +1,7 @@
 ---
 id: 6813b5d8-5548-4f1a-99dc-d654b2389d12
-title: "Resultater og veien videre"
-linkTitle: "Resultater og veien videre"
+title: Resultater og veien videre
+linkTitle: Resultater og veien videre
 weight: 90
 lastmod: 2026-11-22T04:06:29+01:00
 last_editor: Erik Hagen
@@ -30,20 +30,21 @@ Fase 1 ble gjennomført februar–april 2026 og avsluttet med en demo 30. april.
 - For lite planlegging i forkant ga flere diskusjoner og mer famling enn nødvendig.
 - Virkelighetsoppfatningen og problemforståelsen spriket. Det noen så som et stort problem, var et ikke-problem for andre.
 - Det var ulike syn på hvordan problemet burde løses, og det gikk mye tid til arkitekturvalg.
-- Tilgang til data fra kommunenes fagsystemer kan bli kostbart. Leverandørene tar betalt per kommune for å låse opp data, og avtalene tar ikke høyde for deling. Summen blir mange millioner kroner for landet sett under ett.
+- Tilgang til data fra kommunenes fagsystemer kan bli kostbart. Mange kommuner må betale en engangssum, pluss en årlig lisens for hvert ny kobling til et api. 
+- Et annet hovedproblem er tilgangen på gode, syntetiske testdata. Dette er et viktig funn. Det er forståelig at kommuner, som er presset på tid og kapasitet, ikke setter av tid og penger til å sette opp komplette og vedlikeholdte Test/Staging-miljø. Det er svært få kommuner som har et slikt miljø, og om de har kjøpt dette så prioriteres ikke vedlikeholdet. Arbeidsmengden for å vedlikeholde et slikt miljø kan i prinsippet være stort, da det ideelt sett skal representere en virkelig kommune med alle de data som finnes i et oppvekstsystem. 
 
 ## Erfaringer og tiltak
 
 Erfaringsrapporten går gjennom hver fase og foreslår tiltak til prosjektets håndbok for piloter (se [Arbeidsmodell](/styring/arbeidsmodell/)).
 
 | Fase | Erfaring | Tiltak |
-|---|---|---|
+| --- | --- | --- |
 | Velge pilot | Grunnlaget for valget var for tynt, smertepunktene uklare og målene ikke godt nok forankret. Det manglet en tydelig case-eier | Oppdatere malen for casebeskrivelser med case-eier og mål. Sende ut casebeskrivelser og innkalle til workshop i god tid. Peke ut representanter for kommuner og fylkeskommuner |
 | Oppstart | For kort tid mellom valg av pilot, planleggingsworkshop og oppstart. Gevinstpotensialet var uklart, og det var ulike meninger om POC-en skulle gi læring eller en kjørbar tjeneste | Bedre tid til planlegging. Definere målene tidlig, med en egen OKR-økt når teamet er satt. Tydelig skille mellom pilotens og kjerneteamets oppgaver, og eskaleringsveier |
 | Drømmereise | Drømmereiser tar lengre tid å lage. En felles drømmereise kan avdekke ulik problemforståelse | Skaffe ressurser til drømmereiser eller skalere ned. AS-IS og TO-BE som egne steg i planen |
 | Velge POC eller MVP | Uklart om piloten skulle lage POC eller MVP. Valget om å kjøre POC-en hos KS Digital var for dårlig forankret | Som for oppstart |
 | Lage det | Høyt tempo i sprinter på to uker fungerte. Det trengs en som holder i piloten. Oppgavene var for store og manglet tydelig «ferdig». For lite samarbeid på tvers av arbeidsgrupper. Engasjementet var vanskelig å holde oppe mot slutten. Alternativene ble ikke evaluert, noe som skapte uklarheter | Sprinter på tre uker med standup annenhver dag. Egen delprosjektleder. Sårbarhetsanalyse tidlig. Felles sted for dokumentasjon (docs.samt-bu.no). Mal for arkitektur- og løsningsbeskrivelser som grunnlag for beslutninger. Fora som tar diskusjoner som løftes ut av piloten (arkitekturforum). Gevinstvurdering som steg i malen |
-| Evaluering | OKR ble ikke etablert, men det ble gjort en overordnet gevinstanalyse | |
+| Evaluering | OKR ble ikke etablert, men det ble gjort en overordnet gevinstanalyse |  |
 | Formidling | Piloten ble blant annet presentert på eKommune | Lage en sak om piloten |
 
 Andre erfaringer:
