@@ -3,7 +3,7 @@ id: 6813b5d8-5548-4f1a-99dc-d654b2389d12
 title: "Results and the way forward"
 linkTitle: "Results and the way forward"
 weight: 90
-lastmod: 2026-11-22T04:06:29+01:00
+lastmod: 2026-12-02T19:55:10+01:00
 last_editor: Erik Hagen
 
 ---
