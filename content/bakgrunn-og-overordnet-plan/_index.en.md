@@ -1,8 +1,10 @@
 ---
 id: a56cd398-bb2d-41c5-81cb-a0b886649130
-title: "Plan and status"
-linkTitle: "Plan and status"
+title: "Background and overall plan"
+linkTitle: "Background and overall plan"
 weight: 14
+aliases:
+ - /en/pilotering/pilot-1/plan-og-status/
 lastmod: 2026-12-02T02:35:17+01:00
 last_editor: Erik Hagen
 

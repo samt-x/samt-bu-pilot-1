@@ -10,7 +10,7 @@ last_editor: Erik Hagen
 
 {{< i-arbeid >}}
 
-The way forward is phase 2: a 12-week continuation. The plan is a draft (version 0.3, 29 September 2026) and has not been approved. The proposed project owner is KS Digital. Work packages, milestones and schedule are under [Plan and status](/en/pilotering/pilot-1/plan-og-status/#plan-for-phase-2).
+The way forward is phase 2: a 12-week continuation. The plan is a draft (version 0.3, 29 September 2026) and has not been approved. The proposed project owner is KS Digital. Work packages, milestones and schedule are under [Background and overall plan](/en/pilotering/pilot-1/bakgrunn-og-overordnet-plan/#plan-for-phase-2).
 
 ## Core idea
 
