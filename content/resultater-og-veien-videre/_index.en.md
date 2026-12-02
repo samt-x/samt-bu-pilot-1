@@ -30,7 +30,8 @@ Phase 1 was carried out from February to April 2026 and concluded with a demo on
 - Too little planning in advance led to more discussions and more fumbling than necessary.
 - Perceptions of reality and understanding of the problem diverged. What some saw as a major problem was a non-problem for others.
 - There were differing views on how the problem should be solved, and a lot of time went into architecture choices.
-- Access to data from the municipalities' line-of-business systems can become costly. The suppliers charge per municipality to unlock data, and the agreements do not take sharing into account. The total comes to many millions of kroner for the country as a whole.
+- Access to data from the municipalities' line-of-business systems can become costly. Many municipalities have to pay a one-off sum, plus an annual licence for each new connection to an API.
+- Another main problem is access to good synthetic test data. This is an important finding. It is understandable that municipalities, pressed for time and capacity, do not set aside time and money to set up complete and maintained test/staging environments. Very few municipalities have such an environment, and where they have bought one, its maintenance is not prioritised. The workload of maintaining such an environment can in principle be large, since it should ideally represent a real municipality with all the data found in a system for childhood and education services.
 
 ## Experiences and measures
 
@@ -48,7 +49,7 @@ The lessons-learned report goes through each phase and proposes measures for the
 
 Other experiences:
 
-- It is difficult to get data out of the municipalities' line-of-business systems, even when it is stated in the tender documents. Bergen has experienced this.
+- Access to synthetic test data is currently a major obstacle.
 - Communication tools and document management, such as Teams, are difficult to get working across organisations.
 - The partners need to understand the importance of time recording and how the co-funding rules work.
 - Those who worked on information models spent a lot of time familiarising themselves with the domain and existing standards. Someone with a good overview of the domain would have given better speed from the start.
