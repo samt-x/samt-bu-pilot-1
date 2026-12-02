@@ -30,8 +30,8 @@ Fase 1 ble gjennomført februar–april 2026 og avsluttet med en demo 30. april.
 - For lite planlegging i forkant ga flere diskusjoner og mer famling enn nødvendig.
 - Virkelighetsoppfatningen og problemforståelsen spriket. Det noen så som et stort problem, var et ikke-problem for andre.
 - Det var ulike syn på hvordan problemet burde løses, og det gikk mye tid til arkitekturvalg.
-- Tilgang til data fra kommunenes fagsystemer kan bli kostbart. Mange kommuner må betale en engangssum, pluss en årlig lisens for hvert ny kobling til et api. 
-- Et annet hovedproblem er tilgangen på gode, syntetiske testdata. Dette er et viktig funn. Det er forståelig at kommuner, som er presset på tid og kapasitet, ikke setter av tid og penger til å sette opp komplette og vedlikeholdte Test/Staging-miljø. Det er svært få kommuner som har et slikt miljø, og om de har kjøpt dette så prioriteres ikke vedlikeholdet. Arbeidsmengden for å vedlikeholde et slikt miljø kan i prinsippet være stort, da det ideelt sett skal representere en virkelig kommune med alle de data som finnes i et oppvekstsystem. 
+- Tilgang til data fra kommunenes fagsystemer kan bli kostbart. Mange kommuner må betale en engangssum, pluss en årlig lisens for hvert ny kobling til et api.
+- Et annet hovedproblem er tilgangen på gode, syntetiske testdata. Dette er et viktig funn. Det er forståelig at kommuner, som er presset på tid og kapasitet, ikke setter av tid og penger til å sette opp komplette og vedlikeholdte Test/Staging-miljø. Det er svært få kommuner som har et slikt miljø, og om de har kjøpt dette så prioriteres ikke vedlikeholdet. Arbeidsmengden for å vedlikeholde et slikt miljø kan i prinsippet være stort, da det ideelt sett skal representere en virkelig kommune med alle de data som finnes i et oppvekstsystem.
 
 ## Erfaringer og tiltak
 
@@ -49,7 +49,7 @@ Erfaringsrapporten går gjennom hver fase og foreslår tiltak til prosjektets h�
 
 Andre erfaringer:
 
-- Det er vanskelig å få data ut av kommunenes fagsystemer, selv når det står i konkurransegrunnlaget. Bergen har erfart dette.
+- Tilgang til syntetiske testdata er i dag en stor bremsekloss.
 - Kommunikasjonsverktøy og dokumenthåndtering, som Teams, er vanskelig å få til å fungere på tvers av organisasjoner.
 - Samarbeidspartnerne må forstå hvor viktig timeføring er, og hvordan reglene for medfinansiering virker.
 - De som arbeidet med informasjonsmodeller, brukte mye tid på å sette seg inn i domenet og eksisterende standarder. Noen med god oversikt over domenet ville gitt bedre fart fra start.
